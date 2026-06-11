@@ -166,7 +166,12 @@ Skill Gap Analysis
 
 ## 📸 Screenshots
 
-Add application screenshots here.
+
+<img width="1919" height="1134" alt="Screenshot 2026-06-11 123915" src="https://github.com/user-attachments/assets/5a0fce43-cb79-4a3d-bd2f-3a4d0250dcbc" />
+<img width="1913" height="1103" alt="Screenshot 2026-06-11 123948" src="https://github.com/user-attachments/assets/fdce19e9-85da-4d2b-81c8-9ca9ff68602c" />
+<img width="1908" height="1147" alt="Screenshot 2026-06-11 124137" src="https://github.com/user-attachments/assets/df2b6914-8731-4a40-8a2e-33bd08e6315e" />
+
+
 
 ```plaintext
 screenshots/
