@@ -1,0 +1,2 @@
+We are looking for a Python Developer with skills in:
+Python, Machine Learning, SQL, Flask, APIs, Git, Data Analysis, NLP.
